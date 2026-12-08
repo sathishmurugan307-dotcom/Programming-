@@ -1,0 +1,31 @@
+#include <stdio.h>
+
+int main()
+{
+    float length, breadth, radius;
+    float area, perimeter;
+    float circleArea, circumference;
+
+    printf("Enter length: ");
+    scanf("%f", &length);
+
+    printf("Enter breadth: ");
+    scanf("%f", &breadth);
+
+    printf("Enter radius: ");
+    scanf("%f", &radius);
+
+    area = length * breadth;
+    perimeter = 2 * (length + breadth);
+
+    circleArea = 3.14 * radius * radius;
+    circumference = 2 * 3.14 * radius;
+
+    printf("Rectangle Area = %.2f\n", area);
+    printf("Rectangle Perimeter = %.2f\n", perimeter);
+
+    printf("Circle Area = %.2f\n", circleArea);
+    printf("Circle Circumference = %.2f\n", circumference);
+
+    return 0;
+}
